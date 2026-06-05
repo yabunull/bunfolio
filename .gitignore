@@ -1,0 +1,50 @@
+# dependencies (bun install)
+node_modules
+
+# build output / publish artifacts
+dist
+out
+*.tgz
+
+# private project notes
+docs/
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# dotenv environment variable files
+.env
+.env.local
+.env.*.local
+
+# caches
+.cache
+.eslintcache
+*.tsbuildinfo
+.bun
+
+# editor / IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# devbox
+.devbox
+
+# Claude Code (per-user, not shared)
+.claude/
+CLAUDE.md
+
+# Agent instructions (project-local, not public docs)
+AGENTS.md

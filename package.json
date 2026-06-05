@@ -1,0 +1,50 @@
+{
+  "name": "bunfolio",
+  "version": "0.1.0",
+  "description": "Bun-native local Markdown viewer and lightweight editor CLI",
+  "module": "src/index.ts",
+  "type": "module",
+  "license": "MIT",
+  "author": "yabunull",
+  "homepage": "https://github.com/yabunull/bunfolio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yabunull/bunfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yabunull/bunfolio/issues"
+  },
+  "keywords": [
+    "bun",
+    "markdown",
+    "viewer",
+    "cli",
+    "local"
+  ],
+  "bin": {
+    "bunfolio": "./src/index.ts"
+  },
+  "files": [
+    "src/client",
+    "src/cli.ts",
+    "src/index.ts",
+    "src/layout.ts",
+    "src/markdown.ts",
+    "src/search.ts",
+    "src/security.ts",
+    "src/tree.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "hono": "^4.12.18"
+  }
+}
